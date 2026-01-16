@@ -1,4 +1,4 @@
-# Multi-Service Test Infrastructure with Docker on AWS EC2
+#🐳 Multi-Service Test Infrastructure with Docker on AWS EC2
 
 This project creates a full testing environment using Docker containers:
 - PostgreSQL
