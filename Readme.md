@@ -54,22 +54,21 @@ Here is a clean ASCII diagram you can include in GitHub or resume:
 Stop all services
 docker compose down
 
-Connection Details
-PostgreSQL
-postgresql://postgres:Root@123@<HOST>:5432/scan_pg
+Connection Details:
+-PostgreSQL
+-postgresql://postgres:Root@123@<"HOST">:5432/scan_pg
 
-MySQL
-mysql://root:Root@123@<HOST>:3306/scan_mysql
+MySQL:
+-mysql://root:Root@123@<"HOST">:3306/scan_mysql
 
-MongoDB
-mongodb://<HOST>:27017
+MongoDB:
+-mongodb://<"HOST">:27017
 
-MailHog (SMTP)
-smtp://<HOST>:1025
+MailHog (SMTP):
+-smtp://<"HOST">:1025
 
 
 Mail UI:
-
-http://<HOST>:8025
+-http://<"HOST">:8025
 
 
