@@ -1,0 +1,32 @@
+version: "3.9"
+
+services:
+
+  postgres:
+    image: postgres:14
+    container_name: postgres-scan
+    environment:
+      POSTGRES_PASSWORD: Root@123
+    ports:
+      - "5432:5432"
+
+  mysql:
+    image: mysql:5.7
+    container_name: mysql-scan
+    environment:
+      MYSQL_ROOT_PASSWORD: Root@123
+    ports:
+      - "3306:3306"
+
+  mongo:
+    image: mongo
+    container_name: mongo-scan
+    ports:
+      - "27017:27017"
+
+  mailhog:
+    image: mailhog/mailhog
+    container_name: fake-mail
+    ports:
+      - "1025:1025"   # SMTP server
+      - "8025:8025"   # Web UI
