@@ -14,12 +14,12 @@ This project creates a full testing environment using Docker containers:
 - Ideal for PII scanning / QA testing
 
 ## Run
-docker compose up -d
+- docker compose up -d
 
 
 
 
- Architecture Diagram (Clean & Resume-Friendly)
+ ## Architecture Diagram (Clean & Resume-Friendly)
 
 Here is a clean ASCII diagram you can include in GitHub or resume:
 
